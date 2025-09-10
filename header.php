@@ -1,0 +1,104 @@
+<!-- ========== header start ========== -->
+  <header class="header">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-5 col-md-5 col-6">
+          <div class="header-left d-flex align-items-center">
+            <div class="menu-toggle-btn mr-15">
+              <button id="menu-toggle" class="main-btn primary-btn btn-hover">
+                <i class="lni lni-bars me-2"></i>
+              </button>
+            </div>
+            
+          </div>
+        </div>
+        <div class="col-lg-7 col-md-7 col-6">
+          <div class="header-right">
+            <!-- notification start -->
+            <div class="notification-box ml-15 d-none d-md-flex">
+              
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="notification">
+              <li>
+                <a href="#0">
+                  <div class="image">
+                    <img src="assets/images/lead/lead-6.png" alt="" />
+                  </div>
+                  <div class="content">
+                    <h6>
+                      John Doe
+                      <span class="text-regular">
+                        comment on a product.
+                      </span>
+                    </h6>
+                    <p>
+                      Lorem ipsum dolor sit amet, consect etur adipiscing
+                      elit Vivamus tortor.
+                    </p>
+                    <span>10 mins ago</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#0">
+                  <div class="image">
+                    <img src="assets/images/lead/lead-1.png" alt="" />
+                  </div>
+                  <div class="content">
+                    <h6>
+                      Jonathon
+                      <span class="text-regular">
+                        like on a product.
+                      </span>
+                    </h6>
+                    <p>
+                      Lorem ipsum dolor sit amet, consect etur adipiscing
+                      elit Vivamus tortor.
+                    </p>
+                    <span>10 mins ago</span>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+          
+        <!-- message end -->
+        <!-- profile start -->
+        <div class="profile-box ml-15">
+          <button class="dropdown-toggle bg-transparent border-0" type="button" id="profile"
+          data-bs-toggle="dropdown" aria-expanded="false">
+          <div class="profile-info">
+            <div class="info">
+              <div class="image">
+                <i class="lni lni-user"></i>
+              </div>
+              <div>
+                <h6 class="fw-500"><?=$_SESSION['nom']?></h6>
+                <p><?=$_SESSION['descr_categorie']?></p>
+
+              </div>
+            </div>
+          </div>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="profile">
+          <li>
+            <div class="author-info flex items-center !p-1">
+              
+            </div>
+          </li>
+          <li class="divider"></li>
+          <li>
+            <a href="modifierpassword.php"> <i class="lni lni-cog"></i> Infos personnelle </a>
+          </li>
+          <li class="divider"></li>
+          <li>
+            <a href="logout.php"> <i class="lni lni-exit"></i> Déconnexion </a>
+          </li>
+        </ul>
+      </div>
+      <!-- profile end -->
+    </div>
+  </div>
+</div>
+</div>
+</header>
+<!-- ========== header end ========== -->
